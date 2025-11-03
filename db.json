@@ -1,0 +1,30 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Yuri Costa Araujo",
+      "email": "yca@gmail.com",
+      "senha": "1234",
+      "dataNasc": "22/05/2007",
+      "oqSente": "Vontade de fumar e dores no peito.",
+      "cep": "57304-160",
+      "rua": "Walmir Novaes dos Santos",
+      "bairro": "Primavera",
+      "cidade": "Arapiraca",
+      "estado": "AL"
+    },
+    {
+      "id": 2,
+      "nome": "Jhenyfer Rafaelly da Silva",
+      "email": "jrs@gmail.com",
+      "senha": "4321",
+      "dataNasc": "11/07/2010",
+      "oqSente": "Tosse seca e cansaço",
+      "cep": "57304-090",
+      "rua": "Francisco Cavalcante",
+      "bairro": "Primavera",
+      "cidade": "Arapiraca",
+      "estado": "AL"
+    }
+  ]
+}
